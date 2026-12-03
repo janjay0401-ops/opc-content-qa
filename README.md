@@ -6,6 +6,29 @@
 
 ---
 
+## 实测效果预览（Visual & Audit Preview）
+
+<table>
+  <tr>
+    <td width="270" align="center" valign="top">
+      <img src="./assets/demo-safezone-check.png" width="240" alt="9:16 Feed UI Safe-Zone Check Demo" />
+      <br />
+      <sub><code>inspect_video.py</code> 自动绘制的 9:16 信息流安全区实测（红框：顶部 14% / 底部 35% 遮挡区；橙框：右侧 15% 互动栏；绿框：安全区）</sub>
+    </td>
+    <td valign="top">
+      <strong>典型发前审片输出示例（口播 / 成片）</strong>
+      <ul>
+        <li><strong>总评定级</strong>：<code>C (33/100, Provisional)</code> — 触发 <code>RL-3 前 2 秒裸奔</code>、<code>RL-4 Name Test 失败</code>、<code>RL-7 AI 腔过重</code></li>
+        <li><strong>Top 1 高杠杆手术</strong>：砍掉前 20 秒背景铺垫与“我不想装……”防御词，0–2 秒直接亮出书面/录屏实证</li>
+        <li><strong>Top 2 去 AI 味与呼吸感</strong>：删掉“不是X而是Y”对称排比与 53 字超长句，单句压进 <code>&lt;= 27 字</code>，补入真实生活细节</li>
+        <li><strong>Top 3 平台安全区与合规</strong>：把底部撞入红色 UI 区的字幕抬升至绿框中上区；替换极限词与硬导流词，改用合规置顶评论投票（<code>扣 1 / 2 / 3</code>）</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 核心特性（What It Audits）
 
 1. **四态内容全覆盖（4 Formats）**
@@ -90,6 +113,8 @@ opc-content-qa/
 ├── LICENSE                                      # CC BY-NC 4.0 协议文本
 ├── NOTICE.md                                    # 上游理论与开源项目署名致谢
 ├── .gitignore
+├── assets/
+│   └── demo-safezone-check.png                  # 9:16 信息流安全区检查示例图
 ├── references/
 │   ├── cognitive-bias-rubric.md                 # 8 大认知偏差、6 类 Hook 机制、转化心理量表
 │   ├── retention-and-voice-audit.md             # 体裁校准、HKRR & 12 点时钟 / <=20s 微节奏、去 AI 味 3 遍审计
