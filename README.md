@@ -1,3 +1,5 @@
+[English](./README_EN.md) | [中文](./README.md)
+
 # OPC Content QA — 教授级一人公司内容全维质检官
 
 > An evidence-based, professor-level Content QA Skill for One-Person Company (OPC) creators and solo founders. Audits **scripts, storyboards, finished videos (local `.mp4`/`.mov` & online URLs), and image-text carousels** across cognitive psychology, retention pacing, anti-AI voice, UI safe zones, multi-platform compliance, and OPC low-cost execution.
@@ -109,7 +111,8 @@ python3 ./scripts/inspect_video.py "/path/to/video.mp4" --platform xhs
 ```text
 opc-content-qa/
 ├── SKILL.md                                     # 教授级 5 步质检主协议与 7 条红线入口
-├── README.md                                    # 使用指南与安装说明
+├── README.md                                    # 中文使用指南与安装说明
+├── README_EN.md                                 # 英文使用指南（English Documentation）
 ├── LICENSE                                      # CC BY-NC 4.0 协议文本
 ├── NOTICE.md                                    # 上游理论与开源项目署名致谢
 ├── .gitignore
